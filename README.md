@@ -1,0 +1,87 @@
+<div align="center">
+  <img src="assets/fastapi-quality.png" alt="FastAPI Quality" width="100%">
+  <p><strong>Eight independent AI skills for Python and FastAPI.</strong><br>
+  Review a change, simplify a workflow or plan an API migration.</p>
+  <p><a href="#install"><strong>Install</strong></a> &nbsp;·&nbsp;
+  <a href="#skills"><strong>Skills</strong></a> &nbsp;·&nbsp;
+  <a href="docs/guide.md"><strong>Python guide</strong></a> &nbsp;·&nbsp;
+  <a href="docs/trials.md"><strong>Report-only trials</strong></a></p>
+</div>
+
+## What a review should catch
+
+```python
+@router.get("/summary")
+async def summary():
+    return read_summary()  # direct call to a synchronous database driver
+```
+
+A normal Python call runs in the caller's context. FastAPI will not move this helper to a worker thread just because it uses `def`. Confirm the driver, session ownership and callers first.
+
+If the operation is synchronous and the driver and session can run safely in a worker thread, this small change may be enough.
+
+```diff
+- async def summary():
++ def summary():
+      return read_summary()
+```
+
+If the app already has an async driver, await its operation. If another caller awaits the function directly, preserve that contract. Test a competing request and cleanup before claiming a performance improvement.
+
+## Install
+
+For a first personal **Codex** installation on macOS or Linux, clone the repository and copy the skill folders.
+
+```bash
+git clone https://github.com/ardavanshamroshan/fastapi-quality.git
+cd fastapi-quality
+dest="${CODEX_HOME:-$HOME/.codex}/skills"
+mkdir -p "$dest"
+cp -Rn skills/fastapi-quality-* "$dest/"
+```
+
+Start a fresh chat in your project and try a read-only review.
+
+```text
+$fastapi-quality-review
+Review one public operation and its tests.
+Cite files and symbols. Separate facts from unknowns.
+Source only. No edits, imports, tests or network calls.
+```
+
+<details>
+<summary><strong>Cursor, one project, ZIP and upgrades</strong></summary>
+
+- **Cursor** · Copy the skill directories to `$HOME/.cursor/skills`.
+- **One project** · Copy them to `.agents/skills` under that project's root.
+- **One skill** · Copy its whole directory, including references and any scripts.
+- **ZIP** · If you downloaded the source from GitHub, extract it and run the copy commands inside the extracted directory. For the standalone kit with `skills/` at its root, run the following command.
+
+```bash
+unzip -n FastAPI-Quality-Kit.zip 'skills/*' -d "${CODEX_HOME:-$HOME/.codex}"
+```
+
+The copy and unzip commands skip existing files. Compare installed directories before upgrading and preserve any local changes.
+
+</details>
+
+## Skills
+
+Each skill includes the [shared rules](AGENTS.fastapi.md) and works independently. Open a name below to read its instructions.
+
+| Invoke | Use for |
+|---|---|
+| [`$fastapi-quality-review`](skills/fastapi-quality-review/SKILL.md) | Read-only feedback on a change or one workflow. |
+| [`$fastapi-quality-audit`](skills/fastapi-quality-audit/SKILL.md) | Read-only assessment across modules, with explicit coverage. |
+| [`$fastapi-quality-cleanup`](skills/fastapi-quality-cleanup/SKILL.md) | Local simplification and evidence before removal. |
+| [`$fastapi-quality-refactor`](skills/fastapi-quality-refactor/SKILL.md) | Responsibility, scheduling, I/O and query changes. |
+| [`$fastapi-quality-modern`](skills/fastapi-quality-modern/SKILL.md) | Version compatibility, verified deprecations and upgrade plans. |
+| [`$fastapi-quality-security`](skills/fastapi-quality-security/SKILL.md) | Implementation and verification of specified protection requirements. |
+| [`$fastapi-quality-migrate`](skills/fastapi-quality-migrate/SKILL.md) | Consumer compatibility, staged rollout and rollback. |
+| [`$fastapi-quality-teach`](skills/fastapi-quality-teach/SKILL.md) | A worked explanation, exercise and measurable learning goal. |
+
+## What stays optional
+
+The architecture can be a module, feature packages, a layered backend or several services. Keep healthy code. Use typed boundary validation, preserve authorization and control I/O. Choose service classes, repositories, dependency injection, Pydantic models, queues and caches where each solves a real problem.
+
+The optional [metadata helper](skills/fastapi-quality-modern/scripts/profile.py) needs Python 3.11+ to read TOML. The skills themselves are Markdown. Neither the helper nor the skills require installing FastAPI, pydd or pydump into an application.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Review"
+  short_description: "Review a Python change or FastAPI workflow"
+  default_prompt: "Use $fastapi-quality-review to review the current diff for regressions and missing tests. Report only."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Security"
+  short_description: "Implement and verify defined protection rules"
+  default_prompt: "Use $fastapi-quality-security to plan tests for the documented course-editor permissions without editing files."

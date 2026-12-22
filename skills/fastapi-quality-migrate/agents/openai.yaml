@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Migrate"
+  short_description: "Plan staged migrations and verify client parity"
+  default_prompt: "Use $fastapi-quality-migrate to compare two versions of this API and plan a reversible migration. Report only."

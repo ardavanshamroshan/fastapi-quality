@@ -1,0 +1,17 @@
+# Verify compatibility before recommending syntax
+
+1. Read the package's support contract, build backend, extras, lockfiles, CI matrix and deployed workers. A lock can contain multiple versions under different markers. Installed metadata may differ from both. Never infer production from the interpreter running a helper.
+2. The optional profile reads selected PEP 621 names, uv and Poetry lock records and simple requirements entries. It omits raw requirement values, URLs and sources. Check pyproject, constraints, nested requirements files, workspace inheritance, dynamic metadata and installed versions manually where relevant. It does not resolve packages.
+3. Use the environment's documentation workflow. Match the exact release and identify the affected symbol. If a lookup fails, report the gap. Do not send private code or identifiers to a documentation service. Reserve deprecation claims for an official versioned notice or a directly attributable warning.
+
+| Change | Check before adopting | Proof |
+|---|---|---|
+| Python type syntax, dataclasses or generics | Oldest interpreter and type checker, runtime annotation resolution, introspection, import cycles and public generic signatures | Import on the minimum target, type check consumers and compare generated schema. |
+| Pydantic v1 → v2 | Validation helpers, `dict` versus `model_dump`, schema methods, config, settings package, validators, alias policy and ORM attribute loading. Check the actual compatibility namespace. | Compare required, optional and nullable fields, explicitly supplied keys, errors, JSON versus Python mode and nested output. |
+| FastAPI dependency syntax | Verify Annotated metadata and defaults preserve parameter source and OpenAPI. `Depends(scope="function")` for yield dependencies arrived in 0.121.0. Do not recommend it on earlier versions. | Compare teardown before or after response, streaming and failed writes. |
+| Startup events → lifespan | Trace existing startup, middleware, cleanup, app factories, mounted apps and test clients. Supplying lifespan can replace existing event handling. | Start and stop twice, including a partial initialization failure. |
+| SQLAlchemy query or async migration | Account for driver support, result shape, scalar extraction, duplicate rows, lazy I/O, transactions and session expiry. A sync stack may be correct. | Compare returned data and query behavior on a matching disposable engine. |
+| Starlette, Pydantic, FastAPI or HTTP client upgrade | Verify supported package combinations, test adapter, lock markers, production extras and the existing project manager. | Run relevant route fixtures and consumer tests with the intended matrix. Keep package updates separate from code style. |
+| Ruff, mypy, Pyright or packaging | Respect existing tools, target version, source roots, public re-exports and plugin settings. Check optional dependencies separately. | Compare pre-existing diagnostic counts and new diagnostics. Do not silently suppress or autofix unrelated findings. |
+
+Primary references include [Python release notes](https://docs.python.org/3/whatsnew/), [FastAPI releases](https://fastapi.tiangolo.com/release-notes/), [advanced dependencies](https://fastapi.tiangolo.com/advanced/advanced-dependencies/), [Pydantic migration](https://docs.pydantic.dev/latest/migration/) and [SQLAlchemy migration](https://docs.sqlalchemy.org/en/20/changelog/migration_20.html). Use the matching release where these pages differ from the target.

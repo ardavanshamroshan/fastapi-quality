@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Cleanup"
+  short_description: "Simplify Python and verify what can be removed"
+  default_prompt: "Use $fastapi-quality-cleanup to list safe cleanup candidates in the selected files. Report only."

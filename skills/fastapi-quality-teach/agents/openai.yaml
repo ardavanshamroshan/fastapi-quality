@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Teach"
+  short_description: "Explain Python decisions and design an exercise"
+  default_prompt: "Use $fastapi-quality-teach to explain one design decision from this code and give me a practical exercise."

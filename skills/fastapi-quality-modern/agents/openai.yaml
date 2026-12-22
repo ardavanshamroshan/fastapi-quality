@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Modern"
+  short_description: "Verify Python and FastAPI version requirements"
+  default_prompt: "Use $fastapi-quality-modern to check compatibility and documented deprecations before recommending upgrades. Report only."

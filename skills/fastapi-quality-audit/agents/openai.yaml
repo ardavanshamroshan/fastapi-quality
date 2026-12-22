@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Audit"
+  short_description: "Assess Python packages and FastAPI applications"
+  default_prompt: "Use $fastapi-quality-audit to map this application and prioritize recurring problems without edits."

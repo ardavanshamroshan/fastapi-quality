@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastAPI Quality Refactor"
+  short_description: "Refactor a workflow within its existing design"
+  default_prompt: "Use $fastapi-quality-refactor to plan the smallest refactor for this workflow and identify the checks it needs."
