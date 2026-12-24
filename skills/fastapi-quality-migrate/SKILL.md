@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-migrate
 description: Plan or implement staged migrations of Python APIs, SDKs, workers or execution models. Use for compatibility, functional parity and recovery across consumers.
+license: MIT
 ---
 
 # Plan or execute a staged migration

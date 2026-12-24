@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-audit
 description: Map recurring engineering problems and strengths across a Python package, FastAPI app or monorepo. Use for read-only assessment and prioritization.
+license: MIT
 ---
 
 # Assess a codebase or subsystem

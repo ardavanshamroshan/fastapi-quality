@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-modern
 description: Assess or apply version-compatible Python, FastAPI, Pydantic and ORM changes. Use for deprecations, runtime support and dependency upgrade planning.
+license: MIT
 ---
 
 # Assess Python and FastAPI compatibility

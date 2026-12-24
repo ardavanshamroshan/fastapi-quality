@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-cleanup
 description: Simplify local Python code and identify proven dead code, unused dependencies and temporary debug instrumentation in Python or FastAPI projects.
+license: MIT
 ---
 
 # Simplify local Python code

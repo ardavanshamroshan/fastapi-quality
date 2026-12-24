@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-security
 description: Implement or verify a specified FastAPI or Python defensive requirement such as a documented permission rule, data minimization or an approved maintenance fix.
+license: MIT
 ---
 
 # Implement a defined FastAPI protection

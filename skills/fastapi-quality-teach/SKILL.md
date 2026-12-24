@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-teach
 description: Coach a Python or FastAPI developer from a concrete code sample. Use for mentoring, feedback and exercises grounded in demonstrated decisions.
+license: MIT
 ---
 
 # Coach a Python developer

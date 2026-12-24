@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-refactor
 description: Restructure a Python or FastAPI workflow while preserving behavior. Use for mixed responsibilities, blocking calls, duplicated decisions and repeated queries.
+license: MIT
 ---
 
 # Refactor one Python workflow

@@ -1,6 +1,7 @@
 ---
 name: fastapi-quality-review
 description: Read-only review of a Python or FastAPI diff, pull request, function or workflow for concrete regressions and missing behavior checks.
+license: MIT
 ---
 
 # Review one change or workflow

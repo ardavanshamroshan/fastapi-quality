@@ -85,3 +85,5 @@ Each skill includes the [shared rules](AGENTS.fastapi.md) and works independentl
 The architecture can be a module, feature packages, a layered backend or several services. Keep healthy code. Use typed boundary validation, preserve authorization and control I/O. Choose service classes, repositories, dependency injection, Pydantic models, queues and caches where each solves a real problem.
 
 The optional [metadata helper](skills/fastapi-quality-modern/scripts/profile.py) needs Python 3.11+ to read TOML. The skills themselves are Markdown. Neither the helper nor the skills require installing FastAPI, pydd or pydump into an application.
+
+Created by [Ardavan Shamroshan](https://github.com/ardavanshamroshan) · [MIT license](LICENSE)
