@@ -1,0 +1,21 @@
+{
+  "name": "fastapi-quality",
+  "displayName": "FastAPI Quality",
+  "version": "1.0.0",
+  "description": "Trace FastAPI requests into Python helpers and check whether blocking work stalls another request.",
+  "author": {
+    "name": "Ardavan Shamroshan",
+    "url": "https://github.com/ardavanshamroshan"
+  },
+  "license": "MIT",
+  "homepage": "https://ardavanshamroshan.github.io/ai-skills/skills/fastapi-quality",
+  "repository": "https://github.com/ardavanshamroshan/fastapi-quality",
+  "keywords": [
+    "fastapi",
+    "python",
+    "asyncio",
+    "code-review",
+    "refactoring"
+  ],
+  "logo": "./.cursor-plugin/logo.svg"
+}

@@ -6,6 +6,20 @@
 
 <h1 dir="rtl" lang="fa">تحلیل و بازآرایی سرویس‌ها با FastAPI Quality</h1>
 
+<p dir="rtl" lang="fa">اگر <bdi dir="ltr">Node.js</bdi> و <bdi dir="ltr">Git</bdi> نصب هستند، دستور زیر را در پوشهٔ پروژه اجرا کنید. برای کرسر، <code dir="ltr">cursor</code> را جایگزین <code dir="ltr">codex</code> کنید.</p>
+
+```sh
+npx skills add ardavanshamroshan/fastapi-quality --skill fastapi-quality-review --agent codex
+```
+
+<p dir="rtl" lang="fa">در گفت‌وگویی تازه، <code dir="ltr">$fastapi-quality-review</code> را انتخاب کنید و این درخواست را بفرستید.</p>
+
+<blockquote dir="rtl" lang="fa">مسیر یک درخواست را تا تابع کمکی دنبال کن. کدام فراخوانی ممکن است اجرای درخواست دوم را متوقف کند؟ فقط کد را بخوان و گزارش بده.</blockquote>
+
+<p dir="rtl" lang="fa"><a href="examples/concurrency/README.md">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.0">دریافت نسخهٔ <bdi dir="ltr">v1.0.0</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
+
+<p dir="rtl" lang="fa">در این مثال بررسی می‌کنید که هنگام انتظار یک درخواست، درخواست دیگری هم اجرا می‌شود یا نه.</p>
+
 <p dir="rtl" lang="fa">این هشت مهارت را برای پروژه‌های پایتون و FastAPI نوشتم تا مسیر اجرای یک درخواست را از ورود به برنامه تا پایگاه داده بررسی کنم. هر مهارت را می‌توانید جداگانه در کدکس یا کرسر نصب کنید.</p>
 
 <p dir="rtl" lang="fa">برای بازبینی یک تغییر از <code dir="ltr">review</code> و برای بررسی ساختار چند ماژول از <code dir="ltr">audit</code> استفاده کنید. هر دو فقط گزارش می‌دهند. با <code dir="ltr">cleanup</code> کد را ساده کنید و با <code dir="ltr">refactor</code> منطق تکراری را جدا کنید و نحوهٔ اجرای عملیات ورودی و خروجی را بهبود دهید.</p>
