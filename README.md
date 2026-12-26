@@ -1,12 +1,14 @@
 <div align="center">
   <img src="assets/fastapi-quality.png" alt="FastAPI Quality" width="100%">
   <p><strong>Eight independent AI skills for Python and FastAPI.</strong><br>
-  Review a change, simplify a workflow or plan an API migration.</p>
+  Audit async code, simplify workflows, refactor database calls and plan API migrations.</p>
   <p><a href="#install"><strong>Install</strong></a> &nbsp;·&nbsp;
   <a href="#skills"><strong>Skills</strong></a> &nbsp;·&nbsp;
   <a href="docs/guide.md"><strong>Python guide</strong></a> &nbsp;·&nbsp;
-  <a href="docs/trials.md"><strong>Report-only trials</strong></a></p>
+  <a href="docs/trials.md"><strong>Report-only trials</strong></a> · <a href="README.fa.md" lang="fa" dir="rtl">معرفی فارسی</a></p>
 </div>
+
+I built this set for Codex and Cursor to trace a request from a FastAPI route to the database. Start with a read-only review of one workflow or audit several modules. Then choose a separate skill to simplify code, move blocking work, reduce repeated queries or plan a staged API migration with a rollback path.
 
 ## What a review should catch
 
