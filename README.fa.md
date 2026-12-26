@@ -16,7 +16,7 @@ npx skills add ardavanshamroshan/fastapi-quality --skill fastapi-quality-review 
 
 <blockquote dir="rtl" lang="fa">مسیر یک درخواست را تا تابع کمکی دنبال کن. کدام فراخوانی ممکن است اجرای درخواست دوم را متوقف کند؟ فقط کد را بخوان و گزارش بده.</blockquote>
 
-<p dir="rtl" lang="fa"><a href="examples/concurrency/README.md">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.0">دریافت نسخهٔ <bdi dir="ltr">v1.0.0</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
+<p dir="rtl" lang="fa"><a href="examples/concurrency/README.md">مثال عملی</a> · <a href="https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.1">دریافت نسخهٔ <bdi dir="ltr">v1.0.1</bdi></a> · <a href="docs/evaluation.md">نتیجهٔ ارزیابی به انگلیسی</a></p>
 
 <p dir="rtl" lang="fa">در این مثال بررسی می‌کنید که هنگام انتظار یک درخواست، درخواست دیگری هم اجرا می‌شود یا نه.</p>
 

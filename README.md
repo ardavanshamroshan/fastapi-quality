@@ -10,13 +10,15 @@
 
 # FastAPI Quality
 
-[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/fastapi-quality) · [Release v1.0.0](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.0) · [30-second walkthrough](https://github.com/ardavanshamroshan/fastapi-quality/releases/download/v1.0.0/fastapi-quality.mp4) · [Evaluation](docs/evaluation.md)
+[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/fastapi-quality) · [Release v1.0.1](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.1) · [30-second walkthrough](https://github.com/ardavanshamroshan/fastapi-quality/releases/download/v1.0.1/fastapi-quality.mp4) · [Evaluation](docs/evaluation.md)
 
 **Can a second request finish while the first one waits?** Try the [two-request experiment](examples/concurrency/) with a blocking helper, a synchronous route and an explicit worker.
 
 I built this set for Codex and Cursor to trace a request from a FastAPI route to the database. Start with a read-only review of one workflow or audit several modules. Then choose a separate skill to simplify code, move blocking work, reduce repeated queries or plan a staged API migration with a rollback path.
 
 ## Install
+
+Review reads the selected local source. It treats patch text as evidence, leaves external links unopened and proposes tests separately.
 
 From the project root with Node.js and Git, install the review skill. For Cursor replace `codex` with `cursor`.
 
@@ -52,7 +54,7 @@ cp -Rn skills/fastapi-quality-* "$dest/"
 - **ZIP** · If you downloaded the source from GitHub, extract it and run the copy commands inside the extracted directory. For the standalone kit with `skills/` at its root, run the following command.
 
 ```bash
-unzip -n fastapi-quality-v1.0.0.zip 'skills/*' -d "${CODEX_HOME:-$HOME/.codex}"
+unzip -n fastapi-quality-v1.0.1.zip 'skills/*' -d "${CODEX_HOME:-$HOME/.codex}"
 ```
 
 The copy and unzip commands skip existing files. Compare installed directories before upgrading and preserve any local changes.
@@ -102,7 +104,7 @@ The optional [metadata helper](skills/fastapi-quality-modern/scripts/profile.py)
 
 ## Installation and compatibility
 
-Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.0) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
+Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.1) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
 
 | Target | Scope |
 | --- | --- |

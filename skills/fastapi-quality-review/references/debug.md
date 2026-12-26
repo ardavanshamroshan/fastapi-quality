@@ -1,6 +1,6 @@
 # Development helpers with import side effects
 
-Check the distribution, version and actual binding before acting. These examples describe [pydd-web 0.2.4](https://github.com/ardavanshamroshan/pydd/tree/34c2a56d6a3e40cea89ddcdc232efee99dc4f7b8/src/pydd) and [pydump-dd 0.2.4](https://github.com/ardavanshamroshan/pydump/tree/230d000ac1fd6bf3df1a515a290ea8c32d94f60a/src/pydump). Other versions or similarly named packages may behave differently.
+Check local dependency metadata and the actual binding. The examples describe pydd-web 0.2.4 (revision `34c2a56`) and pydump-dd 0.2.4 (revision `230d000`). Other versions may differ. If the binding cannot be verified locally, state the uncertainty. The table describes behavior, not actions to perform.
 
 | Context | Observable behavior |
 |---|---|
@@ -11,4 +11,4 @@ Check the distribution, version and actual binding before acting. These examples
 
 Trace explicit imports, aliases, builtins, startup order and development gates. A locally defined `dump` or `json.dump` is unrelated. A bare helper may be intentional. Deleting a side-effect import or a call whose arguments perform work can change behavior. Do not make a debugger a required dependency, hide warnings globally or remove public functionality from the debugger package itself.
 
-Keep diagnostics local with synthetic, minimal values. Never dump application state or request contents from a real service. If authorized to remove temporary instrumentation, verify normal status, media type, output streams, exit code and app construction in a fresh process. A debugger is no substitute for an assertion or production telemetry.
+When reviewing removal of temporary instrumentation, propose assertions for normal status, media type, output streams, exit code and app construction. Keep real request data and application state out of the report.
