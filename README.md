@@ -10,7 +10,7 @@
 
 # FastAPI Quality
 
-[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/fastapi-quality) · [Release v1.0.1](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.1) · [30-second walkthrough](https://github.com/ardavanshamroshan/fastapi-quality/releases/download/v1.0.1/fastapi-quality.mp4) · [Evaluation](docs/evaluation.md)
+[Handbook](https://ardavanshamroshan.github.io/ai-skills/skills/fastapi-quality) · [Release v1.0.2](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.2) · [30-second walkthrough](https://github.com/ardavanshamroshan/fastapi-quality/releases/download/v1.0.2/fastapi-quality.mp4) · [Evaluation](docs/evaluation.md)
 
 **Can a second request finish while the first one waits?** Try the [two-request experiment](examples/concurrency/) with a blocking helper, a synchronous route and an explicit worker.
 
@@ -54,7 +54,7 @@ cp -Rn skills/fastapi-quality-* "$dest/"
 - **ZIP** · If you downloaded the source from GitHub, extract it and run the copy commands inside the extracted directory. For the standalone kit with `skills/` at its root, run the following command.
 
 ```bash
-unzip -n fastapi-quality-v1.0.1.zip 'skills/*' -d "${CODEX_HOME:-$HOME/.codex}"
+unzip -n fastapi-quality-v1.0.2.zip 'skills/*' -d "${CODEX_HOME:-$HOME/.codex}"
 ```
 
 The copy and unzip commands skip existing files. Compare installed directories before upgrading and preserve any local changes.
@@ -89,7 +89,7 @@ Each skill includes the [shared rules](AGENTS.fastapi.md) and works independentl
 |---|---|
 | [`$fastapi-quality-review`](skills/fastapi-quality-review/SKILL.md) | Read-only feedback on a change or one workflow. |
 | [`$fastapi-quality-audit`](skills/fastapi-quality-audit/SKILL.md) | Read-only assessment across modules, with explicit coverage. |
-| [`$fastapi-quality-cleanup`](skills/fastapi-quality-cleanup/SKILL.md) | Local simplification and evidence before removal. |
+| [`$fastapi-quality-cleanup`](skills/fastapi-quality-cleanup/SKILL.md) | Trace local bindings and side effects before removing debugging code. |
 | [`$fastapi-quality-refactor`](skills/fastapi-quality-refactor/SKILL.md) | Responsibility, scheduling, I/O and query changes. |
 | [`$fastapi-quality-modern`](skills/fastapi-quality-modern/SKILL.md) | Version compatibility, verified deprecations and upgrade plans. |
 | [`$fastapi-quality-security`](skills/fastapi-quality-security/SKILL.md) | Implementation and verification of specified protection requirements. |
@@ -104,7 +104,7 @@ The optional [metadata helper](skills/fastapi-quality-modern/scripts/profile.py)
 
 ## Installation and compatibility
 
-Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.1) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
+Use the Skills CLI for a single skill or the [release ZIP](https://github.com/ardavanshamroshan/fastapi-quality/releases/tag/v1.0.2) for a complete package. The ZIP contains `skills/` and a Cursor plugin manifest. For a manual project install, copy the desired skill directory, including its supporting files, into `.agents/skills/` for Codex or `.cursor/skills/` for Cursor. Keep a single copy per agent.
 
 | Target | Scope |
 | --- | --- |

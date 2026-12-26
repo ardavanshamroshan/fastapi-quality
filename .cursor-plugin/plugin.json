@@ -1,7 +1,7 @@
 {
   "name": "fastapi-quality",
   "displayName": "FastAPI Quality",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Trace FastAPI requests into Python helpers and check whether blocking work stalls another request.",
   "author": {
     "name": "Ardavan Shamroshan",
